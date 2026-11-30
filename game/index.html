@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emberwild — Survive the Night</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0d1a12;
+    height: 100%;
+    overflow: hidden;
+  }
+  #wrap {
+    position: relative;
+    width: 1280px;
+    height: 720px;
+    margin: 0 auto;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    background: #5d9c42;
+  }
+  #hint {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    text-align: center;
+    color: #fff;
+    font: 12px/1.5 sans-serif;
+    text-shadow: 0 1px 2px #000;
+    pointer-events: none;
+    opacity: 0.75;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">WASD move &nbsp;·&nbsp; E gather &nbsp;·&nbsp; B campfire &nbsp;·&nbsp; T torch &nbsp;·&nbsp; Q eat berry</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
